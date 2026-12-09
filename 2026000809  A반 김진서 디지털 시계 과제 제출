@@ -1,3 +1,5 @@
+ 유튜브 영상 링크:https://youtube.com/shorts/HPvDB8ba1HU (설명란,더보기를 확인해주세요.)
+
 ESP8266 디지털 시계 및 온습도 측정 시스템
 1. 프로젝트 소개
 
@@ -427,5 +429,3 @@ Hardware: ESP8266 NodeMCU, LCD 16x2 I2C, DHT11, Buzzer
 Language: Arduino C++
 
 Time Zone: Korea Standard Time (UTC+9)
-
-10. 유튜브 영상 링크:https://youtube.com/shorts/HPvDB8ba1HU (설명란,더보기를 확인해주세요.)
